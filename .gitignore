@@ -1,0 +1,10 @@
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore environment folders
+venv/
+node_modules/
+
+# Ignore private configuration
+.env
